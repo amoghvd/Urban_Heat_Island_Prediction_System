@@ -1,0 +1,45 @@
+{
+  "data_source": "SYNTHETIC DEMO DATA (seed 42), not satellite results",
+  "n_rows": 14400,
+  "features": [
+    "ndvi",
+    "ndbi",
+    "brightness",
+    "pop_density",
+    "bio1_c",
+    "veg_built_diff",
+    "log_pop_density"
+  ],
+  "target": "lst_c",
+  "validation": "spatial block (24px tiles, 5 folds)",
+  "metrics": [
+    {
+      "model": "Ridge",
+      "mae_c": 1.057,
+      "rmse_c": 1.321,
+      "r2": 0.9304
+    },
+    {
+      "model": "Random Forest",
+      "mae_c": 1.123,
+      "rmse_c": 1.405,
+      "r2": 0.9212
+    },
+    {
+      "model": "Hist Gradient Boosting",
+      "mae_c": 1.1,
+      "rmse_c": 1.377,
+      "r2": 0.9243
+    }
+  ],
+  "best_model": "Ridge",
+  "permutation_importance": {
+    "bio1_c": 0.3138,
+    "ndbi": 0.1568,
+    "veg_built_diff": 0.1266,
+    "ndvi": 0.0777,
+    "log_pop_density": 0.0217,
+    "brightness": 0.0054,
+    "pop_density": -0.0001
+  }
+}

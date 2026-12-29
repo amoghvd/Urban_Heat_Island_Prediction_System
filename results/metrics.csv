@@ -1,0 +1,4 @@
+model,mae_c,rmse_c,r2
+Ridge,1.057,1.321,0.9304
+Random Forest,1.123,1.405,0.9212
+Hist Gradient Boosting,1.1,1.377,0.9243
